@@ -1,0 +1,56 @@
+{
+  "phase5_run": "20261201T102722506733Z",
+  "phase6_run": "20261203T085752577419Z",
+  "transactions": {
+    "phase5_registrations": 8,
+    "phase5_evidence_anchors": 11,
+    "phase6_screen_start": 1,
+    "phase6_screen_rounds": 100
+  },
+  "payload_bytes": {
+    "digest_sha256_bytes": 32,
+    "canonical_reading_bytes": 589,
+    "canonical_explanation_bytes": 792,
+    "phase6_round_verdict_mean_bytes": 4624.7,
+    "phase6_round_verdict_p95_bytes": 4627.0,
+    "phase6_verdicts_total_bytes": 462470
+  },
+  "latency_and_throughput": {
+    "local_100_rounds_seconds": 7.031460900001548,
+    "fabric_100_rounds_seconds": 61.85565809999753,
+    "fabric_overhead_seconds": 54.82419719999598,
+    "mean_ledger_commit_overhead_ms_per_round": 548.2419719999598,
+    "round_commit_throughput_tx_per_sec": 1.8240121170439563,
+    "total_end_to_end_tx_per_sec": 1.6166669803809588
+  },
+  "storage": {
+    "fabric_network_total": {
+      "files": 304,
+      "bytes": 140047251
+    },
+    "peer1_ledger": {
+      "files": 76,
+      "bytes": 4144679
+    },
+    "peer2_ledger": {
+      "files": 73,
+      "bytes": 4112051
+    },
+    "orderer_raft": {
+      "files": 0,
+      "bytes": 0
+    },
+    "crypto_msp": {
+      "files": 133,
+      "bytes": 84889
+    },
+    "phase5_private_evidence": {
+      "files": 25,
+      "bytes": 389912
+    },
+    "phase6_fabric_folder": {
+      "files": 8,
+      "bytes": 730395
+    }
+  }
+}

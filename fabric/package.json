@@ -1,0 +1,1 @@
+{"name":"greenfed-fabric-audit","version":"1.0.0","private":true,"scripts":{"build":"tsc","chaincode":"fabric-chaincode-node start"},"dependencies":{"fabric-shim":"2.5.8","@hyperledger/fabric-gateway":"1.7.1","@grpc/grpc-js":"1.13.4"},"devDependencies":{"typescript":"5.8.3","@types/node":"22.15.30"}}

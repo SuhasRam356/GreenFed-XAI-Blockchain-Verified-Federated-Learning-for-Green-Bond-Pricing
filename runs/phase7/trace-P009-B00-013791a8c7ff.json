@@ -1,0 +1,109 @@
+{
+  "bond_id": "P009-B00",
+  "project_id": "P009",
+  "bank_id": "Bank2",
+  "inputs": {
+    "rating_tier": 2.0,
+    "years_to_maturity": 9.0,
+    "coupon_pct": 3.9043,
+    "carbon_score": 40.3021898,
+    "controversies": 3.0
+  },
+  "model_hash": "d55c56f15957307f6a4099d62c4290eacc495a0efb65b573ddb35925ab834720",
+  "model_round": 100,
+  "background_version": "greenfed/shap-bg/v1/seed-42/n-100",
+  "background_size": 100,
+  "base_value_bp": 125.35795593261719,
+  "contributions": [
+    {
+      "feature": "rating_tier",
+      "label": "Credit Rating Tier",
+      "input_value": 2.0,
+      "shap_bp": 2.6613075733184814,
+      "abs_shap_bp": 2.6613075733184814
+    },
+    {
+      "feature": "years_to_maturity",
+      "label": "Years to Maturity",
+      "input_value": 9.0,
+      "shap_bp": -2.155355453491211,
+      "abs_shap_bp": 2.155355453491211
+    },
+    {
+      "feature": "coupon_pct",
+      "label": "Coupon Rate (%)",
+      "input_value": 3.9043,
+      "shap_bp": 1.9734246730804443,
+      "abs_shap_bp": 1.9734246730804443
+    },
+    {
+      "feature": "carbon_score",
+      "label": "Verified Carbon Score",
+      "input_value": 40.3021898,
+      "shap_bp": 8.457256317138672,
+      "abs_shap_bp": 8.457256317138672
+    },
+    {
+      "feature": "controversies",
+      "label": "ESG Controversies",
+      "input_value": 3.0,
+      "shap_bp": 10.822125434875488,
+      "abs_shap_bp": 10.822125434875488
+    }
+  ],
+  "predicted_bp": 147.11669921875,
+  "additivity_error_bp": 1.52587890625e-05,
+  "within_tolerance": true,
+  "reading_sha256": "1fc29a600a5aeabcfde1e0bf5c39d11f58cbf4bc84905d7b8b9006e93c198224",
+  "reading_signature_valid": true,
+  "ledger_receipts": {
+    "phase5_reading_receipt": {
+      "bank": "Bank1",
+      "channel": "greenfed",
+      "commitment": "5b0bf13a604a6b6f6a5dc7d32cf2887c2d8d8ef4fe75afe7c8902ee0a04d8277",
+      "kind": "reading",
+      "msp": "Org1MSP",
+      "txid": "a4d152801290f4d4ac22acca1ef5b7135e5a0fcc5ec3e23e6f2f25bced75eb03",
+      "block": "32",
+      "validationCode": 0
+    },
+    "phase5_explanation_receipt": {
+      "bank": "Bank1",
+      "channel": "greenfed",
+      "commitment": "85eb0804c1113192e1bd2d4bcef710c5d4eb3e2f4ae07a7908f37a9eb75b6be8",
+      "kind": "explanation",
+      "msp": "Org1MSP",
+      "txid": "888e7d34acee91eb0e05500e267dd752e138b19b6773111065669456ba5c3989",
+      "block": "41",
+      "validationCode": 0
+    },
+    "phase5_bank_update_receipt": {
+      "bank": "Bank2",
+      "channel": "greenfed",
+      "commitment": "e01eb4e84afdfd6ca27edda98e371a6f60eddef6e058425ed0cf6e509b32a9af",
+      "kind": "update",
+      "msp": "Org1MSP",
+      "txid": "85df243f8011137564a61a6a1b852e030cfb3bb5ac6bf78422bcef42b2aab91d",
+      "block": "34",
+      "validationCode": 0
+    },
+    "phase5_reference_bond": "P009-B00",
+    "phase6_round100_receipt": {
+      "accepted": [
+        "Bank1",
+        "Bank2",
+        "Bank3",
+        "Bank6",
+        "Bank7",
+        "Bank8"
+      ],
+      "applied": true,
+      "next": "e4511190b897b0713ce9902417942062eb25bd9785927d58784cb373c1b905aa",
+      "round": 100,
+      "run": "750d1782749d847ff604dd09a04c0e42d370494354dbc441bd5659bc3d000f25",
+      "submitted": 8,
+      "txid": "3cd4430b2ea7ed8f123be1afc0b6d8ac24df9ea1ec29bfecc8d8389f20153812",
+      "block": "272"
+    }
+  }
+}

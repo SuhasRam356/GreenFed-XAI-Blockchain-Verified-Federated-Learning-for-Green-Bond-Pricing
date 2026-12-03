@@ -1,0 +1,26 @@
+# Python & local portable runtime (exceeds GitHub 100 MB file limit)
+__pycache__/
+*.py[cod]
+*.pyo
+runtime/
+
+# Node dependencies & caches
+**/node_modules/
+fabric/.npm-cache/
+
+# Hyperledger Fabric Windows binaries & local peer/orderer ledger state
+fabric/bin/
+fabric/network/
+
+# Heavy generated run outputs (reproducible via run-phase1..8.bat)
+runs/*
+!runs/phase7/
+!runs/phase8/
+runs/phase8/*/seeds/
+runs/phase8/smoke-2seeds/
+!runs/phase9/
+runs/phase9/smoke-repro/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

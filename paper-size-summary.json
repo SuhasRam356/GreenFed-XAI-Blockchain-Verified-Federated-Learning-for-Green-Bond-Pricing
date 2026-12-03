@@ -1,0 +1,32 @@
+{
+  "config": {
+    "profile": "paper-size",
+    "seed": 42,
+    "carbon_effect_bp_per_point": -0.8,
+    "simulator_version": 1
+  },
+  "metrics": {
+    "train": {
+      "count": 7000,
+      "rmse_bp": 8.57845555741732,
+      "mae_bp": 6.843956314464093,
+      "mean_baseline_rmse_bp": 28.80345628665659
+    },
+    "validation": {
+      "count": 1500,
+      "rmse_bp": 8.706403991923775,
+      "mae_bp": 6.985687758403382,
+      "mean_baseline_rmse_bp": 28.11041128422369
+    },
+    "test": {
+      "count": 1500,
+      "rmse_bp": 8.718816837164306,
+      "mae_bp": 6.930442937444969,
+      "mean_baseline_rmse_bp": 28.975740737045623
+    }
+  },
+  "projects": 500,
+  "readings": 24000,
+  "missing_features": 0,
+  "out_of_range_scores": 0
+}

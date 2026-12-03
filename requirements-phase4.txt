@@ -1,0 +1,21 @@
+-r requirements-phase3.txt
+Pygments==2.21.0
+cffi==2.1.1
+click==8.5.1
+cryptography==42.0.8
+flwr==1.13.1
+grpcio==1.64.3
+iterators==0.0.2
+markdown-it-py==4.3.0
+mdurl==0.1.2
+numpy==2.2.6
+pathspec==0.12.1
+protobuf==4.25.9
+pycparser==3.12
+pycryptodome==3.24.1
+rich==13.9.4
+shellingham==1.5.4
+tomli==2.5.0
+tomli_w==1.2.0
+typer==0.12.5
+typing_extensions==4.16.0

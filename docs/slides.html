@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenFed-XAI · Viva Presentation</title>
+  <style>
+    :root { --bg:#080d14; --card:#0f1622; --text:#f1f5f9; --muted:#94a3b8; --accent:#10b981; --cyan:#06b6d4; --rose:#f43f5e; --border:#1e293b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,Segoe UI,Arial,sans-serif; background:var(--bg); color:var(--text); display:flex; flex-direction:column; min-height:100vh; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:14px 28px; border-bottom:1px solid var(--border); background:#0b111a; }
+    main { flex:1; display:flex; align-items:center; justify-content:center; padding:28px; }
+    .slide { display:none; width:100%; max-width:980px; background:var(--card); border:1px solid var(--border); border-radius:16px; padding:40px 46px; box-shadow:0 20px 50px rgba(0,0,0,0.45); }
+    .slide.active { display:block; }
+    h1 { margin:0 0 12px; font-size:32px; color:#fff; }
+    h2 { margin:0 0 16px; font-size:26px; color:var(--accent); }
+    p, li { font-size:17px; line-height:1.6; color:#cbd5e1; }
+    ul { padding-left:22px; }
+    table { width:100%; border-collapse:collapse; margin-top:14px; font-size:14px; }
+    th, td { border-bottom:1px solid var(--border); padding:9px 12px; text-align:left; }
+    th { color:var(--muted); text-transform:uppercase; font-size:12px; }
+    .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-top:18px; }
+    .kpi { background:#161f2e; border:1px solid var(--border); border-radius:12px; padding:16px; }
+    .kpi .v { font-size:24px; font-weight:700; color:var(--accent); margin-top:6px; font-family:Consolas,monospace; }
+    .kpi .l { font-size:12px; color:var(--muted); text-transform:uppercase; }
+    .bad { color:var(--rose) !important; }
+    footer { display:flex; justify-content:space-between; align-items:center; padding:14px 28px; border-top:1px solid var(--border); background:#0b111a; color:var(--muted); font-size:13px; }
+    button { background:#161f2e; color:#fff; border:1px solid var(--border); padding:8px 16px; border-radius:8px; cursor:pointer; font-size:13px; }
+    button:hover { border-color:var(--accent); color:var(--accent); }
+    code { background:#161f2e; padding:2px 6px; border-radius:4px; color:var(--cyan); font-size:0.9em; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>GreenFed-XAI</strong> · Blockchain-Verified Federated ESG Bond Pricing</div>
+    <div id="counter">Slide 1 / 8</div>
+  </header>
+  <main>
+    <section class="slide active">
+      <h1>GreenFed-XAI</h1>
+      <p style="font-size:20px;color:var(--accent)">Blockchain-Verified Federated Learning &amp; Explainable AI for Green Bond Yield Spread Prediction</p>
+      <p>Suhas R. · Department of Computer Science &amp; Engineering</p>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="l">Synthetic Portfolio</div><div class="v">10,000 Bonds</div></div>
+        <div class="kpi"><div class="l">Federation</div><div class="v">8 Virtual Banks</div></div>
+        <div class="kpi"><div class="l">Permissioned Ledger</div><div class="v">Fabric 2.5.16</div></div>
+        <div class="kpi"><div class="l">Evaluation</div><div class="v">5 Seeds × 100 Rds</div></div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <h2>Research Question &amp; Financial Target</h2>
+      <p><strong>Yield Spread (bp):</strong> <code>bond_yield_pct − matched_benchmark_pct</code> (e.g., <code>6.80% − 6.00% = 80 bp</code>). Coupon is a separate input feature.</p>
+      <ul>
+        <li><strong>Problem 1:</strong> Greenwashing &amp; corrupted IoT carbon readings.</li>
+        <li><strong>Problem 2:</strong> Banks cannot pool confidential bond portfolios centrally.</li>
+        <li><strong>Problem 3:</strong> Black-box ML predictions lack cryptographic provenance.</li>
+      </ul>
+      <p style="margin-top:18px;border-left:3px solid var(--accent);padding-left:14px;"><em>Research question: On identical simulated portfolios, how much do verified environmental readings and screened model updates change prediction error, and what time and storage does the audit trail cost?</em></p>
+    </section>
+
+    <section class="slide">
+      <h2>End-to-End Architecture (Phases 1–9)</h2>
+      <ul>
+        <li><strong>Oracle (Phase 2):</strong> Ed25519 sensor signatures, 90-min freshness, calibration check, ±12-pt jump limit.</li>
+        <li><strong>Baselines &amp; Flower FL (Phases 3–4):</strong> Linear, XGBoost, Centralized MLP, and 8-bank FedAvg (128-64-32-1 MLP).</li>
+        <li><strong>Fabric &amp; Screening (Phases 5–6):</strong> Org1MSP + Org2MSP, Raft orderer, Euclidean norm screening (τ=2.5, quorum ≥ 5).</li>
+        <li><strong>Exact SHAP &amp; Dashboard (Phase 7):</strong> Exact Shapley over frozen 100-bond background (&lt; 10⁻⁴ bp gap) + 4-view React UI.</li>
+        <li><strong>Reproducibility (Phases 8–9):</strong> 5-seed evaluation, overhead metrics, offline demo bundle &amp; SHA-256 manifest.</li>
+      </ul>
+    </section>
+
+    <section class="slide">
+      <h2>5-Seed Model Accuracy (paper-size, 1,500 test bonds)</h2>
+      <table>
+        <thead><tr><th>Model</th><th>Test RMSE (bp)</th><th>Test MAE (bp)</th><th>Test MAPE (%)</th></tr></thead>
+        <tbody>
+          <tr><td>Training Mean</td><td>28.82 ± 0.39</td><td>23.65 ± 0.22</td><td>28.62 ± 1.24%</td></tr>
+          <tr><td>Linear Regression</td><td>8.69 ± 0.11</td><td>6.92 ± 0.06</td><td>7.71 ± 0.15%</td></tr>
+          <tr><td>XGBoost</td><td>8.79 ± 0.13</td><td>7.01 ± 0.08</td><td>7.84 ± 0.15%</td></tr>
+          <tr><td>Centralized PyTorch MLP</td><td>8.71 ± 0.08</td><td>6.94 ± 0.05</td><td>7.76 ± 0.21%</td></tr>
+          <tr><td>Clean FedAvg (Sample)</td><td>9.87 ± 0.25</td><td>7.85 ± 0.15</td><td>9.09 ± 0.37%</td></tr>
+          <tr><td>Plain FedAvg (2 Noisy Banks)</td><td class="bad">30.60 ± 0.66</td><td>28.89 ± 0.74</td><td>34.09 ± 0.89%</td></tr>
+          <tr><td><strong>GreenFed-XAI Fixed τ=2.5 (2 Noisy)</strong></td><td><strong>9.84 ± 0.24</strong></td><td><strong>7.83 ± 0.14</strong></td><td><strong>9.06 ± 0.39%</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="slide">
+      <h2>Adversarial Screening &amp; Honest Failure Findings</h2>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="l">2-Noisy Attack Rejection (τ=2.5)</div><div class="v">100% (200/200)</div></div>
+        <div class="kpi"><div class="l">Clean False Rejection (τ=2.5)</div><div class="v">0.0% (0/600)</div></div>
+        <div class="kpi"><div class="l">Calibrated τ=99th-pct RMSE</div><div class="v bad">14.83 ± 6.80 bp</div></div>
+        <div class="kpi"><div class="l">Steady Sensor Bias Survivorship</div><div class="v bad">-9.70 ± 0.63 pts</div></div>
+      </div>
+      <ul style="margin-top:16px;">
+        <li>Fixed <code>τ = 2.5</code> reduced 2-noisy-bank RMSE by <strong>67.8%</strong> across all 5 seeds with 0 skipped rounds.</li>
+        <li>Tight pilot-calibrated thresholds skipped 89–90 rounds on seeds 7 &amp; 21, demonstrating why safety margins matter.</li>
+        <li>Steady +20% biased sensors (5% of fleet) pass signature &amp; jump rules—documented in our trust boundary.</li>
+      </ul>
+    </section>
+
+    <section class="slide">
+      <h2>Exact SHAP Feature Attribution (5 Seeds)</h2>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="l">#1 Credit Rating Tier</div><div class="v">14.69 ± 1.71 bp</div></div>
+        <div class="kpi"><div class="l">#2 Verified Carbon Score</div><div class="v">9.99 ± 0.56 bp</div></div>
+        <div class="kpi"><div class="l">#3 Years to Maturity</div><div class="v">6.08 ± 0.43 bp</div></div>
+        <div class="kpi"><div class="l">Carbon 20 → 80 Shift</div><div class="v">-39.25 ± 1.16 bp</div></div>
+      </div>
+      <p style="margin-top:18px;">Exact interventional Shapley over all <code>2⁵ = 32</code> coalitions guarantees <code>base + Σ SHAP = predicted_bp</code> to within <code>&lt; 10⁻⁴ bp</code> (vs. <code>1.0 bp</code> tolerance).</p>
+    </section>
+
+    <section class="slide">
+      <h2>Hyperledger Fabric Audit Overhead</h2>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="l">100 Rounds (Local vs Fabric)</div><div class="v">7.03s vs 61.86s</div></div>
+        <div class="kpi"><div class="l">Mean Commit Overhead</div><div class="v">548.2 ms / round</div></div>
+        <div class="kpi"><div class="l">Signed Round Verdict</div><div class="v">4.62 KB mean</div></div>
+        <div class="kpi"><div class="l">Persisted Ledger State</div><div class="v">133.56 MiB</div></div>
+      </div>
+      <p style="margin-top:18px;">Off-chain private stores hold raw tensors &amp; readings; Fabric anchors salted 32-byte SHA-256 commitments, verifier Ed25519 attestations, MSP identities, and quorum verdicts.</p>
+    </section>
+
+    <section class="slide">
+      <h2>Live Demo: Trace <code>P009-B00</code> &amp; Interactive UI</h2>
+      <ul>
+        <li><strong>View 1 — Bond Trace &amp; XAI:</strong> Sensor <code>D009</code> → Ed25519 verified → SHAP Waterfall → What-If Carbon Slider.</li>
+        <li><strong>View 2 — Model Benchmarks:</strong> Carbon effects (<code>0.0 / -0.3 / -0.8</code>), Global SHAP, Bank1–Bank8 breakdown.</li>
+        <li><strong>View 3 — FL Screening Monitor:</strong> 100-round gradient norms vs. <code>τ = 2.5</code> across all 8 banks.</li>
+        <li><strong>View 4 — Fabric Audit &amp; Tamper Verifier:</strong> Edit any JSON byte &amp; verify live commitment mismatch.</li>
+      </ul>
+      <p style="margin-top:18px;color:var(--accent)">Launch anytime: <code>.\run-phase7.bat</code> → <code>http://127.0.0.1:8765</code></p>
+    </section>
+  </main>
+  <footer>
+    <span>Use ← / → arrow keys or buttons to navigate</span>
+    <div>
+      <button onclick="move(-1)">← Previous</button>
+      <button onclick="move(1)">Next →</button>
+    </div>
+  </footer>
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    let idx = 0;
+    function show(n){ idx=(n+slides.length)%slides.length; slides.forEach((s,i)=>s.classList.toggle('active',i===idx)); document.getElementById('counter').textContent=`Slide ${idx+1} / ${slides.length}`; }
+    function move(d){ show(idx+d); }
+    window.addEventListener('keydown', e => { if(e.key==='ArrowRight'||e.key===' ') move(1); if(e.key==='ArrowLeft') move(-1); });
+  </script>
+</body>
+</html>
+

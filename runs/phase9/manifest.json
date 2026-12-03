@@ -1,0 +1,104 @@
+{
+  "project": "GreenFed-XAI",
+  "smoke_reproduction": {
+    "unit_check_680_minus_600_bp": 80.0,
+    "smoke_bonds_total": 100,
+    "smoke_bonds_missing": 0,
+    "smoke_trace_bond": "P004-B00",
+    "smoke_predicted_bp": 67.40872114439145,
+    "smoke_replay_delta_bp": 0.0
+  },
+  "offline_archived_demo": {
+    "phase5_run": "20261201T102722506733Z",
+    "phase5_commitments_verified": 11,
+    "phase6_run": "20261203T085752577419Z",
+    "phase6_fabric_rounds": 100,
+    "reference_bond": "P009-B00",
+    "reference_predicted_bp": 118.71424865722656,
+    "reference_shap_gap_bp": 2.300739288330078e-05,
+    "phase8_5seed_archived": true,
+    "phase8_seeds": [
+      42,
+      7,
+      13,
+      21,
+      99
+    ]
+  },
+  "deliverables_present": 18,
+  "deliverables_missing": [],
+  "checksums": {
+    "demo.py": {
+      "bytes": 7746,
+      "sha256": "b96f4b6fe88b759578ba18e2f26ee07363ce2cf581f6e7284f24ac0971a4e903"
+    },
+    "oracle.py": {
+      "bytes": 6491,
+      "sha256": "718eaecdc334d853cb260f4259c50632940d701cff9166bf4c62f0433fbc5c59"
+    },
+    "phase2.py": {
+      "bytes": 4925,
+      "sha256": "32c37fe03986739c8eb36f4c54f2b0cfd9b3ce9a679fd8632b2ed1fdf32d4a7b"
+    },
+    "phase3.py": {
+      "bytes": 9879,
+      "sha256": "ce79728a4e88651d29965dc3bed1eec5bb17160ac5e0addb4788794217bf6404"
+    },
+    "phase4.py": {
+      "bytes": 12449,
+      "sha256": "8efafc4459e04e1ba17b8e552774c368e1759e9382181a47373abf38792bcc69"
+    },
+    "phase6.py": {
+      "bytes": 13603,
+      "sha256": "70a524f870589aaaa4865705f09debfb5d34070c604365ffd5e8dca0018fcd3b"
+    },
+    "phase7.py": {
+      "bytes": 34327,
+      "sha256": "bb9db28adbbb0db186583cfc4b95d147fe603a65bf0c074f84ca35d259a9f3ad"
+    },
+    "phase7_api.py": {
+      "bytes": 4232,
+      "sha256": "32e3075ea9f075a8874e1e5e02ecda011539fddbefc8d278a6e9e715775e92e1"
+    },
+    "phase8.py": {
+      "bytes": 28319,
+      "sha256": "f3c05bbda9d3b28daee2c4c3694741daea00593eb38f346fcad039461bf5a23f"
+    },
+    "phase9.py": {
+      "bytes": 5396,
+      "sha256": "da2faa781907a44ec0b0610214315eb3a296c412a22182934cdaa5ef22bf9007"
+    },
+    "README.md": {
+      "bytes": 55383,
+      "sha256": "99617a7bf22fc7771c3cd1d5367bf56748cf01a7a82db96b683ba07f49bdd1c4"
+    },
+    "frontend/dist/index.html": {
+      "bytes": 523,
+      "sha256": "1a8e29d2b184b61f292c42db336c42ccbb96d02ac1b0c4b8f3223e2d272a21ab"
+    },
+    "docs/SETUP_AND_REPRODUCIBILITY.md": {
+      "bytes": 2913,
+      "sha256": "3867b36ed7c9a7ad9e91f3423efcd9a1570f2ace71301e109df60210c79a3535"
+    },
+    "docs/PROJECT_REPORT.md": {
+      "bytes": 8920,
+      "sha256": "f81909f98abdaf7e64cc2119e0a1c8d72a5030bc028866e5bb4fdad9c56f020c"
+    },
+    "docs/SLIDES.md": {
+      "bytes": 5584,
+      "sha256": "92053566c73ecb8c596ca9a0d1de3b287ab95452d10c362f28dd0d064f6deaf5"
+    },
+    "docs/slides.html": {
+      "bytes": 10646,
+      "sha256": "dd9b646669a465434dea14cd03dea3e38697469bd9df7656994b349a478682db"
+    },
+    "docs/VIVA_NOTES.md": {
+      "bytes": 4679,
+      "sha256": "eb120b03114a4ab78d6e1d50d1c7a8074ee30ed9c9b70285115b7525c14e6ada"
+    },
+    "runs/phase8/paper-size-5seeds/summary.json": {
+      "bytes": 24681,
+      "sha256": "718f541719d4d585cd16da01d4819e465a9a0383180c7dc28ef5789f0706ae32"
+    }
+  }
+}
